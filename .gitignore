@@ -1,0 +1,22 @@
+# Whitelist mode: ignore everything by default
+*
+
+# Allow tracked directories
+!src/
+!ros2/
+!ros2/keyence_sz16v_ros/
+!ros2/keyence_sz16v_ros/src/
+
+# Allow root project files
+!.gitignore
+!LICENSE
+!Makefile
+!README.md
+
+# Allow C++ driver sources
+!src/*.cpp
+
+# Allow ROS 2 package files
+!ros2/keyence_sz16v_ros/CMakeLists.txt
+!ros2/keyence_sz16v_ros/package.xml
+!ros2/keyence_sz16v_ros/src/*.cpp
